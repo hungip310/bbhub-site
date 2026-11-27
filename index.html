@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BBHub</title>
 <meta name="description" content="">
-<link rel="icon" href="logo.png">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
   <nav id="nav">
     <a href="#home" data-i18n="nav.home"></a>
     <a href="#broadband" data-i18n="nav.broadband"></a>
-    <a href="#ai" data-i18n="nav.ai"></a>
+    <a href="#erp" data-i18n="nav.erp"></a>
     <a href="#acquiring" data-i18n="nav.acquiring"></a>
     <a href="#contact" data-i18n="nav.contact"></a>
   </nav>
@@ -28,13 +28,13 @@
   <div class="hero"><div class="wrap">
     <h1 data-i18n-html="home.h1"></h1>
     <p data-i18n="home.p"></p>
-    <a href="#ai" class="btn" data-i18n="home.cta1"></a><a href="#contact" class="btn ghost" data-i18n="home.cta2"></a>
+    <a href="#erp" class="btn" data-i18n="home.cta1"></a><a href="#contact" class="btn ghost" data-i18n="home.cta2"></a>
   </div></div>
   <section class="rich"><div class="wrap">
     <h2 data-i18n="home.services"></h2><p class="sub" data-i18n="home.services.sub"></p>
     <div class="grid">
       <a href="#broadband" class="card"><div class="ic">🌐</div><h3 data-i18n="bb.title"></h3><p data-i18n="bb.card"></p></a>
-      <a href="#ai" class="card"><div class="ic">🤖</div><h3>HKBN AI+</h3><p data-i18n="ai.card"></p></a>
+      <a href="#erp" class="card"><div class="ic">📊</div><h3 data-i18n="erp.title"></h3><p data-i18n="erp.card"></p></a>
       <a href="#acquiring" class="card"><div class="ic">🏪</div><h3 data-i18n="acq.title"></h3><p data-i18n="acq.card"></p></a>
     </div>
   </div></section>
@@ -51,42 +51,37 @@
   </div></section>
 </div>
 
-<div class="page" id="ai">
+<div class="page" id="erp">
   <div class="hero small"><div class="wrap">
-    <h1>HKBN AI+ <small data-i18n="ai.hero.small"></small></h1>
-    <p data-i18n="ai.hero.p"></p>
+    <h1><span data-i18n="erp.title"></span><small data-i18n="erp.hero.small"></small></h1>
+    <p data-i18n="erp.hero.p"></p>
   </div></div>
   <section class="rich"><div class="wrap">
-    <h2 data-i18n="ai.agents"></h2><p class="sub" data-i18n="ai.agents.sub"></p>
+    <h2 data-i18n="erp.modules"></h2><p class="sub" data-i18n="erp.modules.sub"></p>
     <div class="grid">
-      <div class="card"><h3 data-i18n="ai.hr"></h3><p data-i18n="ai.hr.p"></p></div>
-      <div class="card"><h3 data-i18n="ai.mkt"></h3><p data-i18n="ai.mkt.p"></p></div>
-      <div class="card"><h3 data-i18n="ai.fin"></h3><p data-i18n="ai.fin.p"></p></div>
-      <div class="card"><h3 data-i18n="ai.legal"></h3><p data-i18n="ai.legal.p"></p></div>
-      <div class="card"><h3 data-i18n="ai.sales"></h3><p data-i18n="ai.sales.p"></p></div>
+      <div class="card"><h3 data-i18n="erp.finance"></h3><p data-i18n="erp.finance.p"></p></div>
+      <div class="card"><h3 data-i18n="erp.apar"></h3><p data-i18n="erp.apar.p"></p></div>
+      <div class="card"><h3 data-i18n="erp.purchasing"></h3><p data-i18n="erp.purchasing.p"></p></div>
+      <div class="card"><h3 data-i18n="erp.inventory"></h3><p data-i18n="erp.inventory.p"></p></div>
+      <div class="card"><h3 data-i18n="erp.consolidation"></h3><p data-i18n="erp.consolidation.p"></p></div>
     </div>
   </div></section>
   <section class="rich"><div class="wrap">
-    <h2 data-i18n="ai.why"></h2><p class="sub" data-i18n="ai.why.sub"></p>
+    <h2 data-i18n="erp.why"></h2><p class="sub" data-i18n="erp.why.sub"></p>
     <div class="why">
-      <div><b>100+</b><span data-i18n="ai.w1"></span></div>
-      <div><b data-i18n="ai.w2.t"></b><span data-i18n="ai.w2"></span></div>
-      <div><b data-i18n="ai.w3.t"></b><span data-i18n="ai.w3"></span></div>
-      <div><b data-i18n="ai.w4.t"></b><span data-i18n="ai.w4"></span></div>
+      <div><b data-i18n="erp.w1.t"></b><span data-i18n="erp.w1"></span></div>
+      <div><b data-i18n="erp.w2.t"></b><span data-i18n="erp.w2"></span></div>
+      <div><b data-i18n="erp.w3.t"></b><span data-i18n="erp.w3"></span></div>
+      <div><b data-i18n="erp.w4.t"></b><span data-i18n="erp.w4"></span></div>
     </div>
   </div></section>
   <section class="rich"><div class="wrap">
-    <h2 data-i18n="ai.price"></h2><p class="sub" data-i18n="ai.price.sub"></p>
-    <div class="grid">
-      <div class="card price"><h3>WorkMate STARTER</h3><div class="amt">HK$98<span data-i18n="ai.permonth"></span></div>
-        <ul><li data-i18n="ai.s1"></li><li data-i18n="ai.s2"></li><li data-i18n="ai.skills"></li><li data-i18n="ai.term"></li></ul></div>
-      <div class="card price hot"><div class="tag" data-i18n="ai.hot"></div><h3>WorkMate ESSENTIAL</h3><div class="amt">HK$298<span data-i18n="ai.permonth"></span></div>
-        <ul><li data-i18n="ai.e1"></li><li data-i18n="ai.e2"></li><li data-i18n="ai.skills"></li><li data-i18n="ai.term"></li></ul></div>
-      <div class="card price"><h3>CubeRouter FLEX</h3><div class="amt">HK$1,288<span data-i18n="ai.perpurchase"></span></div>
-        <ul><li data-i18n="ai.f1"></li><li data-i18n="ai.f2"></li><li data-i18n="ai.f3"></li></ul></div>
+    <h2 data-i18n="erp.enquiry"></h2><p class="sub" data-i18n="erp.enquiry.sub"></p>
+    <div class="panel left narrow wrap">
+      <p data-i18n="erp.referral"></p>
+      <p class="note" data-i18n="erp.note"></p>
+      <a href="#contact" class="btn" data-i18n="common.enquire.now"></a>
     </div>
-    <p class="note"><span data-i18n="ai.note"></span><br><span data-i18n="ai.source"></span> <a href="https://www.hkbnes.com/web/tc/hkbn-ai/" target="_blank" rel="noopener">HKBN Enterprise Solutions</a></p>
-    <p class="center"><a href="#contact" class="btn" data-i18n="common.enquire.now"></a></p>
   </div></section>
 </div>
 

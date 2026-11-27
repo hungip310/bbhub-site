@@ -24,7 +24,9 @@
 
   var pages=$$('.page'),links=$$('#nav a');
   function show(){
-    var id=location.hash.slice(1),el=document.getElementById(id);
+    var id=location.hash.slice(1);
+    if(id==='ai'){history.replaceState(null,'','#erp');id='erp'}
+    var el=document.getElementById(id);
     if(!el||!el.classList.contains('page'))id='home';
     pages.forEach(function(p){p.classList.toggle('active',p.id===id)});
     links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+id)});
