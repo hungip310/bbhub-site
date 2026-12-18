@@ -72,14 +72,14 @@ window.I18N={
   "contact.fbbtn": "前往 Facebook 專頁",
   "privacy.title": "私隱政策",
   "terms.title": "條款及細則",
-  "cookie.text": "網站目前不使用非必要 Cookies；語言及偏好選擇會儲存在瀏覽器。為免舊同意在撤回後被誤用，每次重新載入均會再次詢問。詳情請參閱",
+  "cookie.text": "網站目前不使用非必要 Cookies。您的選擇會儲存在瀏覽器，可隨時在頁尾更改。詳情請參閱",
   "cookie.acceptall": "接受所有 Cookies",
   "cookie.settings": "Cookies 設定",
   "cookie.reject": "僅接受必要 Cookies",
   "cookie.save": "儲存設定",
   "cookie.always": "永遠啟用",
   "cookie.pref.title": "私隱偏好中心",
-  "cookie.pref.intro": "網站目前沒有使用以下非必要 Cookies。選擇僅適用於本次載入；重新載入後須再次選擇。",
+  "cookie.pref.intro": "網站目前沒有使用以下非必要 Cookies。您的選擇會儲存在瀏覽器，並可隨時更改。",
   "cookie.c1": "必要 Cookies",
   "cookie.c1.d": "瀏覽器本機儲存用於記住語言及偏好；無法使用時網站仍可瀏覽。",
   "cookie.c2": "效能 Cookies",
@@ -89,7 +89,8 @@ window.I18N={
   "cookie.c4": "廣告／目標 Cookies",
   "cookie.c4.d": "目前沒有使用。",
   "storage.lang": "無法儲存語言選擇；本次仍可切換語言，重新載入後可能需要重新選擇。",
-  "storage.cookie": "無法儲存 Cookies 選擇；本次選擇已即時生效，重新載入後須再次選擇。"
+  "storage.cookie": "無法儲存 Cookies 選擇。本次選擇已生效，但重新載入後可能出現先前的選擇，請檢查設定。",
+  "storage.cookieRead": "無法讀取已儲存的 Cookies 選擇；請重新選擇。重新載入後可能無法記住您的選擇。"
  },
  "zh-Hans": {
   "nav.home": "首页",
@@ -164,14 +165,14 @@ window.I18N={
   "contact.fbbtn": "前往 Facebook 专页",
   "privacy.title": "私隐政策",
   "terms.title": "条款及细则",
-  "cookie.text": "网站目前不使用非必要 Cookies；语言及偏好选择会储存在浏览器。为免旧同意在撤回后被误用，每次重新载入均会再次询问。详情请参阅",
+  "cookie.text": "网站目前不使用非必要 Cookies。您的选择会储存在浏览器，可随时在页尾更改。详情请参阅",
   "cookie.acceptall": "接受所有 Cookies",
   "cookie.settings": "Cookies 设定",
   "cookie.reject": "仅接受必要 Cookies",
   "cookie.save": "储存设定",
   "cookie.always": "永远启用",
   "cookie.pref.title": "私隐偏好中心",
-  "cookie.pref.intro": "网站目前没有使用以下非必要 Cookies。选择仅适用于本次载入；重新载入后须再次选择。",
+  "cookie.pref.intro": "网站目前没有使用以下非必要 Cookies。您的选择会储存在浏览器，并可随时更改。",
   "cookie.c1": "必要 Cookies",
   "cookie.c1.d": "浏览器本地储存用于记住语言及偏好；无法使用时网站仍可浏览。",
   "cookie.c2": "效能 Cookies",
@@ -181,7 +182,8 @@ window.I18N={
   "cookie.c4": "广告／目标 Cookies",
   "cookie.c4.d": "目前没有使用。",
   "storage.lang": "无法储存语言选择；本次仍可切换语言，重新载入后可能需要重新选择。",
-  "storage.cookie": "无法储存 Cookies 选择；本次选择已即时生效，重新载入后须再次选择。"
+  "storage.cookie": "无法储存 Cookies 选择。本次选择已生效，但重新载入后可能出现先前的选择，请检查设定。",
+  "storage.cookieRead": "无法读取已储存的 Cookies 选择；请重新选择。重新载入后可能无法记住您的选择。"
  },
  "en": {
   "nav.home": "Home",
@@ -256,14 +258,14 @@ window.I18N={
   "contact.fbbtn": "Visit our Facebook page",
   "privacy.title": "Privacy Policy",
   "terms.title": "Terms and Conditions",
-  "cookie.text": "We currently use no non-essential cookies. Language and preference choices are stored in your browser. To prevent withdrawn consent being reused, we ask again on every reload. See our",
+  "cookie.text": "We currently use no non-essential cookies. Your choices are stored in your browser and can be changed at any time using the footer. See our",
   "cookie.acceptall": "Accept All Cookies",
   "cookie.settings": "Cookies Settings",
   "cookie.reject": "Reject All",
   "cookie.save": "Confirm My Choices",
   "cookie.always": "Always Active",
   "cookie.pref.title": "Privacy Preference Center",
-  "cookie.pref.intro": "We currently use none of the non-essential cookies below. Your choice applies only until you reload this page, when you will be asked again.",
+  "cookie.pref.intro": "We currently use none of the non-essential cookies below. Your choices are stored in your browser and can be changed at any time.",
   "cookie.c1": "Strictly Necessary Cookies",
   "cookie.c1.d": "Browser storage remembers language and preferences; the site remains available if storage is blocked.",
   "cookie.c2": "Performance Cookies",
@@ -273,6 +275,7 @@ window.I18N={
   "cookie.c4": "Targeting Cookies",
   "cookie.c4.d": "Not currently used.",
   "storage.lang": "Your language choice could not be saved. You can still change languages, but may need to choose again after reloading.",
-  "storage.cookie": "Your cookie choice could not be saved. It applies now, but you must choose again after reloading."
+  "storage.cookie": "Your cookie choice could not be saved. It applies now, but a previous choice may reappear after reloading; please check your settings.",
+  "storage.cookieRead": "Your saved cookie choices could not be read. Please choose again; your choices may not be remembered after reloading."
  }
 };

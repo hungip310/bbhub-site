@@ -2,7 +2,7 @@
   var LANGS=['zh-Hant','zh-Hans','en'];
   var $=function(s){return document.querySelector(s)};
   var $$=function(s){return document.querySelectorAll(s)};
-  var lang='zh-Hant', failures={lang:false,cookie:false};
+  var lang='zh-Hant', failures={lang:false,cookie:false,cookieRead:false};
 
   function readStorage(key){
     try{return localStorage.getItem(key)}
@@ -16,7 +16,8 @@
     var messages=[];
     var d=window.I18N&&I18N[lang];
     if(failures.lang)messages.push(d?d['storage.lang']:'無法儲存語言選擇；重新載入後可能需要重新選擇。');
-    if(failures.cookie)messages.push(d?d['storage.cookie']:'無法儲存 Cookies 選擇；重新載入後須再次選擇。');
+    if(failures.cookie)messages.push(d?d['storage.cookie']:'無法儲存 Cookies 選擇；重新載入後可能出現先前選擇。');
+    if(failures.cookieRead)messages.push(d?d['storage.cookieRead']:'無法讀取已儲存的 Cookies 選擇；請重新選擇。');
     var el=$('#storage-notice');
     el.textContent=messages.join(' ');
     el.hidden=messages.length===0;
@@ -73,11 +74,39 @@
   try{
     var KEY='bbhub_cookie_consent',banner=$('#cookie-banner'),modal=$('#cookie-modal');
     var boxes={perf:$('#ck-perf'),func:$('#ck-func'),tgt:$('#ck-tgt')};
-    // Never restore a stored grant: a later withdrawal may have failed to persist.
     var choice={necessary:true,perf:false,func:false,tgt:false};
+    function parseChoice(raw){
+      if(!raw)return null;
+      try{
+        var c=JSON.parse(raw);
+        if(c&&c.version===1&&c.necessary===true&&
+           typeof c.perf==='boolean'&&typeof c.func==='boolean'&&typeof c.tgt==='boolean'){
+          return {necessary:true,perf:c.perf,func:c.func,tgt:c.tgt};
+        }
+        console.warn('Ignoring unsupported cookie preferences');
+      }catch(e){console.warn('Invalid saved cookie preferences:',e)}
+      return null;
+    }
+    function readChoice(){
+      try{
+        var raw=localStorage.getItem(KEY);
+        failures.cookieRead=false;
+        return parseChoice(raw);
+      }catch(e){
+        console.warn('Unable to read cookie preferences:',e);
+        failures.cookieRead=true;
+        return null;
+      }
+    }
     function save(c){
       choice=c;
-      failures.cookie=!writeStorage(KEY,JSON.stringify(c));
+      failures.cookie=!writeStorage(KEY,JSON.stringify({version:1,necessary:true,perf:c.perf,func:c.func,tgt:c.tgt}));
+      if(failures.cookie){
+        try{localStorage.removeItem(KEY)}
+        catch(e){console.warn('Unable to remove previous cookie preferences:',e)}
+      }else{
+        readChoice();
+      }
       notice();
       banner.hidden=true;
       modal.hidden=true;
@@ -95,6 +124,17 @@
     modal.addEventListener('click',function(e){if(e.target===modal)modal.hidden=true});
     $('#open-cookie').onclick=function(e){e.preventDefault();openModal()};
     $('#cookie-link').classList.add('ready');
-    banner.hidden=false;
+    var saved=readChoice();
+    if(saved)choice=saved;
+    banner.hidden=!!saved;
+    notice();
+    window.addEventListener('storage',function(e){
+      if(e.key!==KEY&&e.key!==null)return;
+      var saved=readChoice();
+      choice=saved||all(false);
+      banner.hidden=!!saved;
+      if(!modal.hidden)openModal();
+      notice();
+    });
   }catch(e){console.error('Cookie controls initialization failed:',e)}
 })();
