@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BBHub</title>
-<meta name="description" content="">
+<title>BBHub 中小企數碼轉型平台</title>
+<meta name="description" content="BBHub 專為香港中小企設計，提供商業寬頻、ERP 企業資源規劃方案轉介及商戶收單服務。">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -12,140 +12,268 @@
 <header><div class="wrap">
   <a href="#home" class="logo"><img src="logo.png" alt="BBHub"></a>
   <nav id="nav">
-    <a href="#home" data-i18n="nav.home"></a>
-    <a href="#broadband" data-i18n="nav.broadband"></a>
-    <a href="#erp" data-i18n="nav.erp"></a>
-    <a href="#acquiring" data-i18n="nav.acquiring"></a>
-    <a href="#contact" data-i18n="nav.contact"></a>
+    <a href="#home" data-i18n="nav.home">首頁</a>
+    <a href="#broadband" data-i18n="nav.broadband">商業寬頻</a>
+    <a href="#erp" data-i18n="nav.erp">ERP 企業資源規劃</a>
+    <a href="#acquiring" data-i18n="nav.acquiring">商戶收單</a>
+    <a href="#contact" data-i18n="nav.contact">聯絡我們</a>
   </nav>
-  <div class="lang" id="lang">
+  <div class="lang js-control" id="lang">
     <button data-lang="zh-Hant">繁</button><button data-lang="zh-Hans">简</button><button data-lang="en">EN</button>
   </div>
 </div></header>
 
+<div id="storage-notice" class="storage-notice" role="status" hidden></div>
 <main>
 <div class="page" id="home">
   <div class="hero"><div class="wrap">
-    <h1 data-i18n-html="home.h1"></h1>
-    <p data-i18n="home.p"></p>
-    <a href="#erp" class="btn" data-i18n="home.cta1"></a><a href="#contact" class="btn ghost" data-i18n="home.cta2"></a>
+    <h1 data-i18n-html="home.h1">中小企數碼轉型平台<br>助您業務走向成功之路</h1>
+    <p data-i18n="home.p">BBHub 專為香港中小企設計，與合作夥伴提供一站式支付以外的商戶服務，以極佳成本效益，支援您的業務發展。</p>
+    <a href="#erp" class="btn" data-i18n="home.cta1">探索 ERP 方案</a><a href="#contact" class="btn ghost" data-i18n="home.cta2">免費諮詢</a>
   </div></div>
   <section class="rich"><div class="wrap">
-    <h2 data-i18n="home.services"></h2><p class="sub" data-i18n="home.services.sub"></p>
+    <h2 data-i18n="home.services">我們的服務</h2><p class="sub" data-i18n="home.services.sub">點擊了解詳情</p>
     <div class="grid">
-      <a href="#broadband" class="card"><div class="ic">🌐</div><h3 data-i18n="bb.title"></h3><p data-i18n="bb.card"></p></a>
-      <a href="#erp" class="card"><div class="ic">📊</div><h3 data-i18n="erp.title"></h3><p data-i18n="erp.card"></p></a>
-      <a href="#acquiring" class="card"><div class="ic">🏪</div><h3 data-i18n="acq.title"></h3><p data-i18n="acq.card"></p></a>
+      <a href="#broadband" class="card"><div class="ic">🌐</div><h3 data-i18n="bb.title">商業寬頻</h3><p data-i18n="bb.card">BBHub 為您配對合適的商業寬頻方案，節省報價所需的時間和成本。</p></a>
+      <a href="#erp" class="card"><div class="ic">📊</div><h3 data-i18n="erp.title">ERP 企業資源規劃</h3><p data-i18n="erp.card">整合財務、採購及庫存資料，透過 BBHub 查詢第三方 ERP 方案。</p></a>
+      <a href="#acquiring" class="card"><div class="ic">🏪</div><h3 data-i18n="acq.title">商戶收單服務</h3><p data-i18n="acq.card">一機支援多種電子支付方式，顧客一拍即付。</p></a>
     </div>
   </div></section>
 </div>
 
 <div class="page" id="broadband">
   <section class="rich broadband"><div class="wrap narrow">
-    <h2 data-i18n="bb.title"></h2><p class="sub" data-i18n="bb.sub"></p>
-    <div class="panel left"><p data-i18n="bb.p1"></p>
-    <ul class="ticks"><li data-i18n="bb.l1"></li><li data-i18n="bb.l2"></li><li data-i18n="bb.l3"></li></ul>
-    <p data-i18n="bb.offer"></p>
-    <p class="note" data-i18n="bb.note"></p>
-    <a href="#contact" class="btn" data-i18n="common.enquire"></a></div>
+    <h2 data-i18n="bb.title">商業寬頻</h2><p class="sub" data-i18n="bb.sub">一次查詢，比較多個供應商方案</p>
+    <div class="panel left"><p data-i18n="bb.p1">不同商戶的網絡需求各異。BBHub 與多間商業寬頻供應商合作，按您的營運場地和需要配對合適方案，幫您節省向各供應商逐一查詢及取得報價所需的時間和成本。</p>
+    <ul class="ticks"><li data-i18n="bb.l1">一次查詢，多方案比較</li><li data-i18n="bb.l2">節省報價所需的時間和成本</li><li data-i18n="bb.l3">適用於門市、辦公室、工廈、期間限定舖等不同場地</li></ul>
+    <p data-i18n="bb.offer">經 BBHub 申請商業寬頻服務，歡迎查詢。</p>
+    <p class="note" data-i18n="bb.note">* 實際方案、價格及優惠以供應商最終報價為準。</p>
+    <a href="#contact" class="btn" data-i18n="common.enquire">查詢方案</a></div>
   </div></section>
 </div>
 
 <div class="page" id="erp">
   <div class="hero small"><div class="wrap">
-    <h1><span data-i18n="erp.title"></span><small data-i18n="erp.hero.small"></small></h1>
-    <p data-i18n="erp.hero.p"></p>
+    <h1><span data-i18n="erp.title">ERP 企業資源規劃</span><small data-i18n="erp.hero.small">連繫財務與日常營運</small></h1>
+    <p data-i18n="erp.hero.p">以同一系統管理總賬、應付應收、採購及庫存，並透過即時財務報表及多公司合併報表掌握業務狀況。</p>
   </div></div>
   <section class="rich"><div class="wrap">
-    <h2 data-i18n="erp.modules"></h2><p class="sub" data-i18n="erp.modules.sub"></p>
+    <h2 data-i18n="erp.modules">核心功能</h2><p class="sub" data-i18n="erp.modules.sub">從財務記錄到採購及庫存管理</p>
     <div class="grid">
-      <div class="card"><h3 data-i18n="erp.finance"></h3><p data-i18n="erp.finance.p"></p></div>
-      <div class="card"><h3 data-i18n="erp.apar"></h3><p data-i18n="erp.apar.p"></p></div>
-      <div class="card"><h3 data-i18n="erp.purchasing"></h3><p data-i18n="erp.purchasing.p"></p></div>
-      <div class="card"><h3 data-i18n="erp.inventory"></h3><p data-i18n="erp.inventory.p"></p></div>
-      <div class="card"><h3 data-i18n="erp.consolidation"></h3><p data-i18n="erp.consolidation.p"></p></div>
+      <div class="card"><h3 data-i18n="erp.finance">總賬及成本中心</h3><p data-i18n="erp.finance.p">集中管理總賬及成本中心會計資料，透過即時損益報表了解各成本中心的財務表現。</p></div>
+      <div class="card"><h3 data-i18n="erp.apar">應付及應收賬款</h3><p data-i18n="erp.apar.p">自動處理應付及應收賬款流程，並以採購單、收貨記錄及發票三方核對協助檢查付款資料。</p></div>
+      <div class="card"><h3 data-i18n="erp.purchasing">採購及預算控制</h3><p data-i18n="erp.purchasing.p">管理採購申請及採購流程，配合預算控制，讓採購支出與預算一起檢視。</p></div>
+      <div class="card"><h3 data-i18n="erp.inventory">庫存管理</h3><p data-i18n="erp.inventory.p">集中管理庫存資料，連繫採購及財務記錄，方便查閱存貨狀況。</p></div>
+      <div class="card"><h3 data-i18n="erp.consolidation">多公司合併報表</h3><p data-i18n="erp.consolidation.p">整合多個公司的財務資料，配合合併及即時財務報表，從整體角度檢視業務表現。</p></div>
     </div>
   </div></section>
   <section class="rich"><div class="wrap">
-    <h2 data-i18n="erp.why"></h2><p class="sub" data-i18n="erp.why.sub"></p>
+    <h2 data-i18n="erp.why">讓營運資料更清晰</h2><p class="sub" data-i18n="erp.why.sub">以整合資料及流程支援管理決策</p>
     <div class="why">
-      <div><b data-i18n="erp.w1.t"></b><span data-i18n="erp.w1"></span></div>
-      <div><b data-i18n="erp.w2.t"></b><span data-i18n="erp.w2"></span></div>
-      <div><b data-i18n="erp.w3.t"></b><span data-i18n="erp.w3"></span></div>
-      <div><b data-i18n="erp.w4.t"></b><span data-i18n="erp.w4"></span></div>
+      <div><b data-i18n="erp.w1.t">資料集中</b><span data-i18n="erp.w1">在同一系統查閱財務、採購及庫存資料</span></div>
+      <div><b data-i18n="erp.w2.t">預算可見</b><span data-i18n="erp.w2">在採購申請流程中檢視預算控制</span></div>
+      <div><b data-i18n="erp.w3.t">核對有據</b><span data-i18n="erp.w3">以採購單、收貨記錄及發票核對交易</span></div>
+      <div><b data-i18n="erp.w4.t">報表整合</b><span data-i18n="erp.w4">透過即時損益及合併報表掌握財務狀況</span></div>
     </div>
   </div></section>
   <section class="rich"><div class="wrap">
-    <h2 data-i18n="erp.enquiry"></h2><p class="sub" data-i18n="erp.enquiry.sub"></p>
+    <h2 data-i18n="erp.enquiry">查詢適合您的 ERP 方案</h2><p class="sub" data-i18n="erp.enquiry.sub">告訴我們您的財務、採購及庫存管理需要</p>
     <div class="panel left narrow wrap">
-      <p data-i18n="erp.referral"></p>
-      <p class="note" data-i18n="erp.note"></p>
-      <a href="#contact" class="btn" data-i18n="common.enquire.now"></a>
+      <p data-i18n="erp.referral">BBHub 提供第三方 ERP 方案轉介，並非 ERP 系統開發商。歡迎聯絡我們，了解相關功能及方案詳情。</p>
+      <p class="note" data-i18n="erp.note">* 實際功能、服務範圍及價格以第三方供應商最終方案及報價為準。</p>
+      <a href="#contact" class="btn" data-i18n="common.enquire.now">立即查詢</a>
     </div>
   </div></section>
 </div>
 
 <div class="page" id="acquiring">
   <section class="rich acquiring"><div class="wrap narrow">
-    <h2 data-i18n="acq.title"></h2><p class="sub" data-i18n="acq.sub"></p>
-    <div class="panel left"><p data-i18n="acq.p1"></p>
-    <ul class="ticks"><li data-i18n="acq.l1"></li><li data-i18n="acq.l2"></li><li data-i18n="acq.l3"></li><li data-i18n="acq.l4"></li><li data-i18n="acq.l5"></li></ul>
-    <a href="#contact" class="btn" data-i18n="common.enquire"></a></div>
+    <h2 data-i18n="acq.title">商戶收單服務</h2><p class="sub" data-i18n="acq.sub">一機支援多種電子支付方式</p>
+    <div class="panel left"><p data-i18n="acq.p1">商戶收單服務方案的信用卡機支援多種電子支付方式，包括信用卡、支付寶、微信支付、Apple Pay、Google Pay 等，讓顧客選擇最方便的方式快速付款，一拍即付。</p>
+    <ul class="ticks"><li data-i18n="acq.l1">特惠交易費</li><li data-i18n="acq.l2">收款方式多樣：Visa、萬事達、銀聯、美國運通、JCB、支付寶、微信支付等</li><li data-i18n="acq.l3">POS 系統整合：可與市面上超過多種零售和餐飲系統整合，減少人為輸入錯誤</li><li data-i18n="acq.l4">安全可靠：支付服務獲 PCI DSS 驗證，保障交易安全</li><li data-i18n="acq.l5">界面簡單，操作容易，輕鬆培訓員工</li></ul>
+    <a href="#contact" class="btn" data-i18n="common.enquire">查詢方案</a></div>
   </div></section>
 </div>
 
 <div class="page" id="contact">
   <section class="rich contact"><div class="wrap narrow center">
-    <h2 data-i18n="contact.title"></h2><p class="sub" data-i18n="contact.sub"></p>
+    <h2 data-i18n="contact.title">聯絡我們</h2><p class="sub" data-i18n="contact.sub">歡迎查詢，了解更多方案詳情</p>
     <div class="panel">
-      <p><b data-i18n="contact.company"></b></p>
-      <p>Facebook：<a href="https://www.facebook.com/BBHub.HK/" target="_blank" rel="noopener"><b data-i18n="contact.fbname"></b></a></p>
-      <p><span data-i18n="contact.tel"></span> <a href="mailto:sales@bbhub.global"><b>sales@bbhub.global</b></a></p>
-      <p><a class="btn" href="https://www.facebook.com/BBHub.HK/" target="_blank" rel="noopener" data-i18n="contact.fbbtn"></a></p>
+      <p><b data-i18n="contact.company">BBHub Limited (樋熥合有限公司)</b></p>
+      <p>Facebook：<a href="https://www.facebook.com/BBHub.HK/" target="_blank" rel="noopener"><b data-i18n="contact.fbname">BBHub 中小企數碼轉型平台</b></a></p>
+      <p><span data-i18n="contact.tel">電郵：</span> <a href="mailto:sales@bbhub.global"><b>sales@bbhub.global</b></a></p>
+      <p><a class="btn" href="https://www.facebook.com/BBHub.HK/" target="_blank" rel="noopener" data-i18n="contact.fbbtn">前往 Facebook 專頁</a></p>
     </div>
   </div></section>
 </div>
 
 <div class="page" id="privacy">
   <section><div class="wrap narrow">
-    <h2 data-i18n="privacy.title"></h2>
-    <article class="policy" id="policy"></article>
+    <h2 data-i18n="privacy.title">私隱政策</h2>
+    <article class="policy" id="policy"><h3>1.個人資料保護承諾</h3>
+<p>1.1 本私隱政策聲明（「本聲明」）適用於樋熥合有限公司及其子公司、聯屬公司及關聯公司（以下簡稱「本公司」、「我們」）所提供的所有產品、應用程式、網站及服務。</p>
+<p>1.2 本公司承諾嚴格遵守香港法例第486章《個人資料（私隱）條例》（「《條例》」）之規定，並保障您的個人資料私隱。為讓您能清楚了解在使用我們的服務時提供個人資料的相關決定，本聲明闡述我們的政策、做法、收集資料的類別、主要用途及您的權利。</p>
+<h3>2. 個人資料的收集</h3>
+<p>2.1 我們收集的個人資料類別將取決於您與本公司的關係性質及您要求的具體服務、產品或設施。我們可能向您收集以下個人資料（包括但不限於）：</p>
+<ul>
+<li>個人基本資料: 姓名、性別、出生日期、國籍、職銜、家庭狀況、護照或其他身份證明文件號碼（按法律要求或相應必要情況）。</li>
+<li>聯絡資料: 電話號碼、手提電話、電郵地址、通訊/郵寄地址及傳真號碼。</li>
+<li>業務資料: 公司名稱、僱主或委託人名稱、業務地址及職位。</li>
+<li>付款及財務資料: 付款或銀行賬戶資料、信用卡或其他支付卡資料（持卡人姓名、卡號、帳單地址及有效期）。</li>
+<li>網絡及技術數據: 在使用我們的網站、應用程式或服務時產生的瀏覽紀錄、IP地址、Cookies數據、域名、訪問時間及個人偏好。</li>
+<li>意見及推廣回應: 您使用我們服務的記錄、個人偏好、意見以及對推廣優惠或問卷調查的回應。</li>
+</ul>
+<p>2.2 未能提供資料的後果: 您並無義務向我們提供所需資料。但若您選擇不提供，我們可能無法向您提供或繼續提供相關資訊、產品、設施或服務，亦無法處理您的查詢或要求。</p>
+<h3>3. 個人資料的使用目的</h3>
+<p>3.1 我們收集的個人資料將不時用於以下一項或多項用途：</p>
+<ul>
+<li>提供、維護及管理本公司的產品、應用程式、設施及服務；</li>
+<li>處理、評估及管理您的申請、查詢、訂單、註冊或帳戶（包括在適當時評估及審查您的信貸狀況、財務狀況及還款能力）；</li>
+<li>進行身份核實、資料準確性驗證、數據比對及日常行政管理；</li>
+<li>計算應付或應收金額，以及追討您所欠的款項或債務；</li>
+<li>執行您與本公司之間的合約條款，並採取適當行動保障本公司的權益或財產；</li>
+<li>與您溝通、提供客戶服務，以及處理您的意見、查詢、投訴或事件；</li>
+<li>協助銀行、金融機構及信貸提供者進行信貸查詢或追收債務；</li>
+<li>進行數據分析、市場研究、問卷調查及內部研究，以提升我們的服務質素；</li>
+<li>防止、偵測或調查洗錢、恐怖分子資金籌集、詐騙、網絡犯罪或其他非法活動；</li>
+<li>遵守適用法律、法律程序、監管要求或政府、監管及執法機關的命令（無論位於香港境內或境外）；</li>
+<li>履行與上述直接相關的任何其他用途，或您不時同意的其他用途。</li>
+</ul>
+<p>3.2 未經您的同意，我們不會故意將您的個人資料用於與上述無關的用途，亦不會出售或出租您的資料。</p>
+<h3>4. 個人資料的披露與轉移</h3>
+<p>4.1 本公司會對您的個人資料嚴格保密。但基於上述用途，我們可能向以下類別人士披露或轉移資料：</p>
+<ul>
+<li>樋熥合有限公司旗下的子公司、聯屬公司或關聯公司；</li>
+<li>本公司聘用之第三方代理、供應商、承包商或服務提供者（如技術支援、數據儲存、數據處理、物流公司、付款處理機構、電訊及市場推廣公司等，該等供應商受嚴格保密條款約束）；</li>
+<li>銀行、金融機構、信貸提供者或債務追收機構（於拖欠款項或追討債務時）；</li>
+<li>對本公司負有保密責任的專業顧問（如會計師、律師及審計師）；</li>
+<li>根據適用法律、法庭命令或政府/監管/執法機構要求必須向其作出披露的機構（或本公司真誠相信披露屬必要以保障權益或安全的情況）；</li>
+<li>本公司或其業務/資產發生合併、收購、出售或重組時的實際或潛在買方、受讓人或承讓人。</li>
+</ul>
+<p>4.2 跨境資料轉移: 您的個人資料可能會被轉移至香港以外地區儲存或處理。若涉及香港境外轉移個人資料，我們將採取合理可行措施，確保境外轉移的資料獲得符合《條例》要求的保護標準，惟須遵守當地司法管轄區的適用規定。</p>
+<h3>5. Cookies 及日誌檔案之使用</h3>
+<p>5.1 Cookies 的使用: 為提供更優質的用戶體驗及個人化服務，我們會使用 Cookies 技術。Cookies 是自動儲存於您瀏覽器/設備中的小型文字檔案，記錄您的網站偏好、瀏覽模式及登入狀態。除非您主動輸入，否則 Cookies 不會擷取您的個人姓名或地址。您可隨時在瀏覽器設定中停用此功能，但這可能導致部分網站功能無法正常運作。</p>
+<p>5.2 日誌檔案: 我們會自動記錄您的 IP 地址、瀏覽器類型、域名及訪問時間等日誌資訊（「Log Files」）。日誌檔案主要用於內部研究、數據分析及系統安全維護，並與您的個人資料分開保存。在法律允許情況下，IP地址可用於調查、防範網站上的不當或非法活動。</p>
+<h3>6. 直接促銷</h3>
+<p>6.1 未經您的同意（或表示不反對），我們不得使用您的個人資料進行直接促銷。</p>
+<p>6.2 經您同意後，我們可能使用您的姓名、電郵地址、電話號碼、聯絡地址、社交媒體資料、交易模式、瀏覽紀錄及個人興趣，透過電郵、應用程式內通知、社交媒體、短訊、電話或郵寄向您發送有關本公司及合作夥伴產品或服務的最新消息、優惠及推廣資訊。</p>
+<p>6.3 選擇退出權利: 您隨時有權免費要求停止接收此類直接促銷資訊。收到您的書面或電郵請求後，我們將儘快停止使用您的資料進行直接促銷。如欲選擇退出，請電郵至：sales@bbhub.global。</p>
+<h3>7. 個人資料的安全與保存</h3>
+<p>7.1 安全防護措施: 我們採用適當的技術、物理及組織安全措施，保障您的個人資料免受未經授權的查閱、處理、抹掉、丟失或誤用。包括採用 SSL 加密技術保護網絡傳輸、架設防火牆系統、嚴格限制存取權限，以及定期檢視資料處理流程。</p>
+<p>7.2 網絡風險提示: 儘管我們盡力保護您的資料，但互聯網傳輸無法保證絕對安全。您理解並接受網絡傳輸的固有風險。建議您妥善保管個人密碼及帳戶資訊，並在使用公用設備後及時登出。</p>
+<p>7.3 保存期限: 我們只會在達成收集目的所需的期間內保存您的個人資料，或按適用法律法規規定的期限保存。超過保存期後，相關資料將被安全地銷毀、刪除或匿名化。</p>
+<h3>8. 兒童個人資料私隱</h3>
+<p>本公司的服務主要面向 18 歲或以上之人士。未經父母或法定監護人同意，我們不會刻意收集、共享或出售 18 歲以下兒童的個人資料。如發現誤收 18 歲以下兒童之個人資料，我們將立即予以刪除。</p>
+<h3>9. 第三方連結及外部網站</h3>
+<p>我們的網站或應用程式可能包含指向第三方外部網站的連結。外部網站獨立營運，並受其本身的私隱政策及條款約束。本公司對外部網站的內容、安全性或私隱做法概無控制權，亦不承擔任何責任。提供連結並不構成本公司對該等網站的認可或合作。建議您在造訪外部網站時仔細閱讀其私隱政策。</p>
+<h3>10. 法律程序中的資料使用</h3>
+<p>若本公司需對您採取法律行動（包括追討欠款或調查潛在違法行為），您同意本公司可使用您提供的個人資料以進行身份識別及採取法律程序。</p>
+<h3>11. 查閱及更正資料的權利</h3>
+<p>11.1 您的權利:</p>
+<ul>
+<li>查詢本公司是否持有您的個人資料；</li>
+<li>查閱本公司持有的您的個人資料；</li>
+<li>要求更正任何不準確的個人資料。</li>
+</ul>
+<p>11.2 行政費用: 根據《條例》規定，本公司有權就處理您的查閱資料要求收取合理的行政費用。</p>
+<p>11.3 聯絡方式: 如欲提出上述查閱或更正要求，或有任何私隱相關查詢，請致函或電郵至以下地址：</p>
+<p>私隱條例事務主任</p>
+<p>公司名稱: 樋熥合有限公司</p>
+<p>公司地址: 香港新界荃灣楊屋道8號如心廣場2座1703室</p>
+<p>電郵: info@bbhub.global</p>
+<h3>12. 政策修訂與文字語言</h3>
+<p>12.1 政策修訂: 本公司保留隨時更新、修改或修訂本私隱政策聲明的權利。任何變更將於本公司網站公佈後即時生效。請定期瀏覽本政策以獲取最新版本。</p>
+<p>12.2 文字語言: 本聲明以英文及中文撰寫。中英文版本如有任何歧異或不一致，概以英文版本為準。</p>
+<p>生效日期: 二○二六年九月</p></article>
   </div></section>
 </div>
 <div class="page" id="terms">
   <section><div class="wrap narrow">
-    <h2 data-i18n="terms.title"></h2>
-    <article class="policy" id="terms-body"></article>
+    <h2 data-i18n="terms.title">條款及細則</h2>
+    <article class="policy" id="terms-body"><h3>1. 關於我們及本條款</h3>
+<p>1.1 本網站由樋熥合有限公司（「BBHub」、「本公司」或「我們」）營運，本公司為於香港註冊成立的公司。BBHub 是為香港中小企（「商戶」）而設的業務轉介及推薦平台，我們向第三方產品及服務供應商（例如商戶收單機構、電訊及寬頻服務供應商、ERP 軟件服務供應商，統稱「供應商」）介紹及推薦商戶。</p>
+<p>1.2 本條款及細則（「本條款」）規管您使用本網站，以及由我們提供的任何轉介、介紹、查詢或相關服務（統稱「服務」）。請連同我們的《私隱政策》一併閱讀。</p>
+<p>1.3 當您瀏覽本網站、提交查詢或要求我們向供應商作出介紹，即表示您已閱讀、明白並同意受本條款約束。如您不同意，請勿使用本網站或服務。</p>
+<p>1.4 如您代表公司或其他機構行事，即表示您聲明已獲授權使該機構受本條款約束，而「您」亦包括該機構。</p>
+<h3>2. 我們服務的性質</h3>
+<p>2.1 僅作轉介。BBHub 僅擔任介紹人的角色。我們並非任何供應商產品或服務的提供者、發行人、收單機構、營運者或製造商，亦非銀行、持牌支付機構、電訊持牌人，或財務、法律或其他專業顧問。</p>
+<p>2.2 與供應商的合約。任何供應商產品或服務的協議，均由您與該供應商直接訂立。BBHub 並非該協議的訂約方，亦不負責協議的履行。供應商本身的條款、收費、服務水平及政策適用，並優先於本網站上的任何資料。</p>
+<p>2.3 不作保證。我們不保證供應商會接納您的申請、提供任何特定價格、費率、優惠、合約期或找數期，亦不保證任何產品或服務可供使用、適合您的需要、不會中斷或沒有錯誤。審批、承保、信貸、盡職審查及開戶決定，一概由有關供應商自行作出。</p>
+<p>2.4 非獨家。我們的推薦僅供一般參考。您可自由並獲鼓勵比較不同選擇，並自行作出獨立決定。</p>
+<h3>3. 您的資料及責任</h3>
+<p>3.1 您在作出查詢或要求介紹時，必須提供真實、準確、最新及完整的資料，並於有變更時及時通知我們。</p>
+<p>3.2 當您要求介紹，即表示您授權 BBHub 按我們的《私隱政策》，為介紹、申請、核實及開戶的目的，向有關供應商收集、使用及披露您的資料（包括業務及聯絡資料，以及在有需要時的身份或商業登記文件）。</p>
+<p>3.3 您有責任遵守適用於您業務的一切法律及規例，包括有關打擊洗錢、恐怖分子資金籌集、制裁、消費者保障及資料保障的法例，並配合供應商合理的合規及核實要求。</p>
+<p>3.4 您不得將本網站或服務用於任何非法、欺詐、具誤導性或濫用的目的，不得試圖未經授權進入任何系統、植入惡意程式碼，或干擾本網站的運作或安全。</p>
+<h3>4. 網站內容、價格及優惠</h3>
+<p>4.1 本網站的資料，包括描述、功能、價格、收費、優惠及優惠期，僅供一般參考。有關資料僅屬指示性質，可能不經通知而更改，亦可能由供應商提供。這些資料並不構成可供接納的要約、報價或 BBHub 的具約束力承諾。</p>
+<p>4.2 優惠及限時優惠須受有關供應商的條款、資格準則及供應情況所限。</p>
+<p>4.3 有關 ERP 功能的內容僅供一般參考。供應商提供的任何 ERP 工具所產生的內容，由該供應商提供，並不構成法律、財務、合規或其他專業意見。如有需要，請另行徵詢獨立專業意見。</p>
+<p>4.4 雖然我們已採取合理謹慎措施，但不保證網站內容準確、完整或最新。</p>
+<h3>5. 知識產權</h3>
+<p>5.1 本網站的所有內容，包括文字、圖像、標誌、版面及設計，均屬 BBHub 所有或已獲授權使用，並受知識產權法例保護。您只可為內部業務用途瀏覽及列印網頁。未經我們事先書面同意，不得複製、轉載、修改、分發或作商業用途。</p>
+<p>5.2 「BBHub」及其標誌屬 BBHub 所有。所有其他名稱、商標及標誌（包括 供應商的商標及標誌）均屬其各自擁有人所有。這些內容在本網站出現，並不表示認可、擁有，或存在超出不時存在的轉介關係以外的關係。</p>
+<h3>6. 第三方網站及服務</h3>
+<p>本網站可能載有第三方網站的連結，包括供應商及社交媒體網站。這些網站並非由我們控制。我們不對其內容、可供使用情況、安全性或私隱做法負責，連結亦不代表認可。您使用這些網站須自行承擔風險，並須受其自身條款所限。</p>
+<h3>7. 免責聲明</h3>
+<p>7.1 在法律允許的最大範圍內，本網站及服務按「現狀」及「可供使用」的基礎提供，不附帶任何明示或默示的保證，包括準確性、適銷性、特定用途適用性及不侵權的保證。</p>
+<p>7.2 我們不保證本網站不會中斷、安全，或沒有錯誤、病毒或其他有害成分。</p>
+<p>7.3 我們不對任何供應商的作為、不作為、產品、服務、價格、質素、延誤或失誤負責。</p>
+<h3>8. 責任限制</h3>
+<p>8.1 在法律允許的最大範圍內，BBHub 及其董事、高級人員、僱員及代理人，不會就因本網站、服務或任何供應商產品或服務而引致或與之相關的任何間接、附帶、特殊或相應而生的損失，或任何利潤、收入、業務、商譽、預期節省或數據的損失承擔責任，不論基於合約、侵權（包括疏忽）或其他理由。</p>
+<p>8.2 本條款並不排除或限制因疏忽導致的死亡或人身傷害、欺詐或欺詐性失實陳述，或根據適用法律（包括《管制免責條款條例》（第 71 章））不能排除或限制的任何其他責任。</p>
+<h3>9. 彌償</h3>
+<p>如因您違反本條款、違反任何法律或第三方權利，或您提供任何不準確或具誤導性的資料，而導致 BBHub 及其董事、高級人員、僱員及代理人蒙受任何申索、損失、責任、損害或開支（包括合理律師費），您同意作出彌償，並使其免受損害。</p>
+<h3>10. 私隱及 Cookies</h3>
+<p>我們按照《個人資料（私隱）條例》（第 486 章）及我們的《私隱政策》處理個人資料。本網站按《私隱政策》所述使用 Cookies，您可隨時透過「Cookies 設定」管理您的偏好。</p>
+<h3>11. 暫停及終止</h3>
+<p>我們可隨時暫停、限制或終止您使用本網站或服務，而毋須承擔責任，包括我們合理地相信您已違反本條款或適用法律的情況。按其性質應於終止後繼續有效的條款，包括第 5、7、8、9 及 14 條，於終止後繼續有效。</p>
+<h3>12. 修訂</h3>
+<p>我們可隨時修訂本條款，或更改、暫停或終止網站或服務的任何部分。更新後的條款於本網站公佈後生效。您其後繼續使用，即表示接受。請定期查閱本條款。</p>
+<h3>13. 一般條文</h3>
+<p>13.1 完整協議。本條款連同我們的《私隱政策》及您與 BBHub 之間的任何書面協議，構成就其標的事項的完整協議。</p>
+<p>13.2 可分割性。如任何條文被裁定為無效或不可執行，其餘條文仍具十足效力。</p>
+<p>13.3 不構成放棄。未有或延遲行使任何權利，並不構成放棄該權利。</p>
+<p>13.4 轉讓。未經我們書面同意，您不得轉讓或轉移您在本條款下的權利或義務。我們可將我們的權利及義務轉讓予關聯公司或我們業務的繼承人。</p>
+<p>13.5 第三方權利。並非本條款訂約方的人士，無權根據《合約（第三者權利）條例》（第 623 章）強制執行或享有本條款任何條文的利益。</p>
+<p>13.6 不可抗力。因我們合理控制範圍以外的事件而引致的任何失誤或延誤，我們概不負責。</p>
+<h3>14. 管轄法律及司法管轄權</h3>
+<p>本條款及因其引致或與之相關的任何爭議，受香港特別行政區法律管轄。各方服從香港法院的非專屬司法管轄權。</p>
+<h3>15. 語言</h3>
+<p>本條款以英文及中文撰寫。中英文版本如有任何歧異或不一致，概以英文版本為準。</p>
+<h3>16. 聯絡我們</h3>
+<p>如對本條款有任何疑問，請聯絡樋熥合有限公司電郵：info@bbhub.global。</p>
+<p>生效日期: 二○二六年十月</p></article>
   </div></section>
 </div>
 </main>
 
 <footer>
   <div>© 2026 BBHub Limited</div>
-  <div class="flinks"><a href="#privacy" data-i18n="privacy.title"></a> · <a href="#terms" data-i18n="terms.title"></a> · <a href="#" id="open-cookie" data-i18n="cookie.settings"></a></div>
+  <div class="flinks"><a href="#privacy" data-i18n="privacy.title">私隱政策</a> · <a href="#terms" data-i18n="terms.title">條款及細則</a> <span id="cookie-link" class="js-control"> · <a href="#" id="open-cookie" data-i18n="cookie.settings">Cookies 設定</a></span></div>
 </footer>
 
 <div id="cookie-banner" class="cookie" role="dialog" aria-live="polite" hidden>
-  <p><span data-i18n="cookie.text"></span> <a href="#privacy" data-i18n="privacy.title"></a></p>
+  <p><span data-i18n="cookie.text">網站目前不使用非必要 Cookies；語言及偏好選擇會儲存在瀏覽器。為免舊同意在撤回後被誤用，每次重新載入均會再次詢問。詳情請參閱</span> <a href="#privacy" data-i18n="privacy.title">私隱政策</a></p>
   <div class="cbtns">
-    <button class="btn" id="ck-accept" data-i18n="cookie.acceptall"></button>
-    <button class="btn line" id="ck-settings" data-i18n="cookie.settings"></button>
+    <button class="btn" id="ck-accept" data-i18n="cookie.acceptall">接受所有 Cookies</button>
+    <button class="btn line" id="ck-settings" data-i18n="cookie.settings">Cookies 設定</button>
   </div>
 </div>
 
 <div id="cookie-modal" class="modal" hidden>
   <div class="mbox" role="dialog" aria-modal="true">
     <button class="mclose" id="ck-close" aria-label="Close">×</button>
-    <h3 data-i18n="cookie.pref.title"></h3>
-    <p data-i18n="cookie.pref.intro"></p>
-    <div class="ckrow"><div><b data-i18n="cookie.c1"></b><small data-i18n="cookie.c1.d"></small></div><span class="always" data-i18n="cookie.always"></span></div>
-    <div class="ckrow"><div><b data-i18n="cookie.c2"></b><small data-i18n="cookie.c2.d"></small></div><label class="sw"><input type="checkbox" id="ck-perf"><i></i></label></div>
-    <div class="ckrow"><div><b data-i18n="cookie.c3"></b><small data-i18n="cookie.c3.d"></small></div><label class="sw"><input type="checkbox" id="ck-func"><i></i></label></div>
-    <div class="ckrow"><div><b data-i18n="cookie.c4"></b><small data-i18n="cookie.c4.d"></small></div><label class="sw"><input type="checkbox" id="ck-tgt"><i></i></label></div>
+    <h3 data-i18n="cookie.pref.title">私隱偏好中心</h3>
+    <p data-i18n="cookie.pref.intro">網站目前沒有使用以下非必要 Cookies。選擇僅適用於本次載入；重新載入後須再次選擇。</p>
+    <div class="ckrow"><div><b data-i18n="cookie.c1">必要 Cookies</b><small data-i18n="cookie.c1.d">瀏覽器本機儲存用於記住語言及偏好；無法使用時網站仍可瀏覽。</small></div><span class="always" data-i18n="cookie.always">永遠啟用</span></div>
+    <div class="ckrow"><div><b data-i18n="cookie.c2">效能 Cookies</b><small data-i18n="cookie.c2.d">目前沒有使用。</small></div><label class="sw"><input type="checkbox" id="ck-perf"><i></i></label></div>
+    <div class="ckrow"><div><b data-i18n="cookie.c3">功能 Cookies</b><small data-i18n="cookie.c3.d">目前沒有使用。</small></div><label class="sw"><input type="checkbox" id="ck-func"><i></i></label></div>
+    <div class="ckrow"><div><b data-i18n="cookie.c4">廣告／目標 Cookies</b><small data-i18n="cookie.c4.d">目前沒有使用。</small></div><label class="sw"><input type="checkbox" id="ck-tgt"><i></i></label></div>
     <div class="cbtns">
-      <button class="btn" id="ck-acceptall2" data-i18n="cookie.acceptall"></button>
-      <button class="btn line" id="ck-reject" data-i18n="cookie.reject"></button>
-      <button class="btn line" id="ck-save" data-i18n="cookie.save"></button>
+      <button class="btn" id="ck-acceptall2" data-i18n="cookie.acceptall">接受所有 Cookies</button>
+      <button class="btn line" id="ck-reject" data-i18n="cookie.reject">僅接受必要 Cookies</button>
+      <button class="btn line" id="ck-save" data-i18n="cookie.save">儲存設定</button>
     </div>
   </div>
 </div>

@@ -33,8 +33,15 @@ h2{text-align:center;color:var(--teal);font-size:32px;margin-bottom:8px}
 .contact{text-align:center}
 .contact p{margin:6px 0}
 footer{background:#0f3342;color:#fff9;text-align:center;padding:24px;font-size:14px}
-.page{display:none;animation:fade .3s}
-.page.active{display:block}
+.page{animation:fade .3s}
+.enhanced .page{display:none}
+.enhanced .page.active{display:block}
+.js-control{display:none}
+.js-control.ready{display:flex}
+a.js-control.ready{display:inline}
+span.js-control.ready{display:inline}
+.storage-notice{background:#fff3cd;color:#493700;padding:12px 20px;text-align:center}
+.storage-notice[hidden]{display:none}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
 nav a.on{color:var(--cyan);border-bottom:2px solid var(--cyan);padding-bottom:4px}
 main{min-height:70vh}
